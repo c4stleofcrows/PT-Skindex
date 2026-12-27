@@ -1,12 +1,20 @@
 # Cain's Skins 
 Order: 
+
 -Robbie Reyes(Ghost Rider)
+
 -Ghost Rider(Robbie Reyes)
+
 -Ace the Bathound
+
 -Harvey Dent(Two Face)
+
 -Bucky Barnes(The Winter Soldier)
+
 -Kurt Wagner(Nightcrawler)
+
 -Frank Castle(Punisher)
+
 -Frown(Sona/OC)
 
 
